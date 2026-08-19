@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Orders Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="sample_data.js"></script>
+</head>
+
+<body>
+    <header id="page-header">
+        <h1 id="page-title">📊 Customer Orders Dashboard</h1>
+
+        <nav id="main-nav">
+            <a href="index.html">🏠 Home</a>
+            <a href="about.html">ℹ️ About</a>
+            <a href="contact.html">📞 Contact</a>
+        </nav>
+    </header>
+
+    <section id="controls-section">
+        <h2 id="controls-heading">Find a Customer</h2>
+
+        <label for="customer-search">Search customers</label>
+        <input type="text" id="customer-search" name="customer-search" placeholder="Type a name or country">
+
+        <button id="reset-selection-btn">Reset selection</button>
+    </section>
+
+    <hr>
+
+    <main id="dashboard-section">
+        <h2 id="dashboard-heading">Dashboard</h2>
+
+        <section id="customers-section">
+            <h3 id="customers-heading">Customers</h3>
+
+            <p id="customer-selection">
+                Select a customer to view their orders.
+                <strong>Selected customer: none</strong>
+            </p>
+
+            <table id="customers-table">
+                <thead>
+                    <tr>
+                        <th>Customer ID</th>
+                        <th>Name</th>
+                        <th>Country</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+
+        </section>
+
+        <hr>
+
+        <section id="orders-section">
+            <h3 id="orders-heading">Orders</h3>
+
+            <p id="selected-order-status">
+                <strong>Selected order: none</strong>
+            </p>
+
+            <table id="orders-table">
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Date</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="order-details-section">
+            <h3 id="order-details-heading">Order Details</h3>
+
+            <p id="order-details-intro">
+                Select an order to see line items.
+            </p>
+
+            <table id="line-items-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Quantity</th>
+                        <th>Unit price</th>
+                        <th>Line total</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+
+            <p id="order-total">
+                <strong>Order total: £20.00</strong>
+            </p>
+        </section>
+    </main>
+
+</body>
+
+</html>
